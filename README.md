@@ -1,50 +1,64 @@
-# Lavanya B | AI & Data Science Portfolio
+# Lavanya B | AI & Data Science
 
-A personal portfolio showcasing my academic journey, technical skills, projects, internships, certifications and achievements.
+### B.Tech Artificial Intelligence & Data Science | Data Analytics | Machine Learning
 
-**Developed using:** React, Vite and Tailwind CSS.
+Welcome to my professional portfolio! I am Lavanya B, a third-year B.Tech Artificial Intelligence and Data Science student at Perumal Manimekalai College of Engineering, graduating in 2028.
 
-## About Me
+I am passionate about Data Analytics, Artificial Intelligence and Machine Learning. I enjoy transforming data into meaningful insights and building practical technology solutions through projects, internships and continuous learning.
 
-I am Lavanya B, a third-year B.Tech student specializing in Artificial Intelligence and Data Science at Perumal Manimekalai College of Engineering.
+---
 
-I am interested in Data Analytics, Artificial Intelligence and Machine Learning. I continuously develop my technical and problem-solving skills through projects, internships and professional certifications.
+## 🎓 Education
 
-## Education
+**B.Tech – Artificial Intelligence and Data Science**
 
-- **Degree:** B.Tech – Artificial Intelligence and Data Science
-- **College:** Perumal Manimekalai College of Engineering
-- **Expected Graduation:** 2028
-- **CGPA:** 9.0/10
+Perumal Manimekalai College of Engineering
 
-## Technical Skills
+- Academic Year: Third Year
+- Expected Graduation: 2028
+- CGPA: 9.0/10
 
-- Python
-- SQL
-- Excel
-- Power BI
-- Tableau
-- Machine Learning
-- Data Analytics
-- Artificial Intelligence
-- Streamlit
+---
 
-## Projects
+## 💻 Technical Skills
 
-1. Student Career Skill Gap Analyzer
-2. Resume Skill Gap Analyzer
-3. AI Route Application
+| Category | Skills |
+|---|---|
+| Programming | Python, SQL |
+| Data Analytics | Excel, Power BI, Tableau |
+| AI & ML | Machine Learning, Artificial Intelligence |
+| Development | Streamlit, React, GitHub |
+| Technologies | Data Analytics, Generative AI |
 
-## Internships
+---
 
-- ADVIYO – Database Management
-- Prime Vector – Data Science
-- Cognifyz Technologies – Data Analysis
-- SkillCraft Technology – Data Science
-- SaiKet Systems – Python Development
-- NoviTech R&D – Data Analytics
+## 🚀 Projects
 
-## Certifications
+### 1. Student Career Skill Gap Analyzer
+A data-driven project that analyzes student skills and identifies potential career skill gaps.
+
+### 2. Resume Skill Gap Analyzer
+A web application that helps analyze resume skills and identify areas for improvement.
+
+### 3. AI Route Application
+An AI-focused application developed as part of my technical project work.
+
+---
+
+## 💼 Internship Experience
+
+| Organization | Domain |
+|---|---|
+| ADVIYO | Database Management |
+| Prime Vector | Data Science |
+| Cognifyz Technologies | Data Analysis |
+| SkillCraft Technology | Data Science |
+| SaiKet Systems | Python Development |
+| NoviTech R&D | Data Analytics |
+
+---
+
+## 🏆 Certifications & Professional Learning
 
 - AWS ML Engineer Associate Curriculum Overview
 - Get Started Developing Agents in Microsoft Foundry
@@ -55,16 +69,47 @@ I am interested in Data Analytics, Artificial Intelligence and Machine Learning.
 - AI Orchestrator Workshop – Outskill
 - MongoDB Basics for Students
 - Gemini Certified Student (K12) – Google
-- Cybersecurity Analyst Job Simulation – Tata/Forage
-- GenAI Powered Data Analytics Job Simulation – Tata/Forage
+- Cybersecurity Analyst Job Simulation – Tata Forage
+- GenAI Powered Data Analytics Job Simulation – Tata Forage
 
-## Achievements
+---
 
-- Microsoft Student Ambassadors Registered Member
-- Technical learning and professional development
-- Internship and certification achievements
+## 🌟 Achievements
 
-## Run Locally
+- Selected for a Microsoft Foundry student initiative.
+- Completed multiple technical internships.
+- Earned certifications across AI, Data Analytics and Cybersecurity.
+- Developed practical projects using Python, Machine Learning and Streamlit.
+- Maintained a CGPA of 9.0/10.
+
+---
+
+## 🛠️ Technologies & Tools
+
+Python | SQL | Excel | Power BI | Tableau | Machine Learning | Streamlit | React | GitHub
+
+---
+
+## 🌐 Professional Profiles
+
+- **GitHub:** https://github.com/lavanyajothi2007-tech
+- **Portfolio:** https://lavanya-ai-data-science-portfolio-boui-n08tyth6t-lavanya-8c23.vercel.app
+
+---
+
+## ⚙️ Run This Project Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/lavanyajothi2007-tech/lavanya-ai-data-science-portfolio.git
+```
+
+Navigate to the project:
+
+```bash
+cd lavanya-ai-data-science-portfolio
+```
 
 Install dependencies:
 
@@ -72,7 +117,7 @@ Install dependencies:
 npm install
 ```
 
-Start development server:
+Start the development server:
 
 ```bash
 npm run dev
@@ -84,39 +129,28 @@ Build for production:
 npm run build
 ```
 
-Preview production build:
+---
 
-```bash
-npm run preview
-```
+## 🚀 Deployment
 
-## Update Portfolio Content
+This portfolio is developed using React, Vite and Tailwind CSS and deployed through Vercel.
 
-All portfolio content is maintained in:
-
-`src/data.js`
-
-- **Profile Photo:** `public/images/lavanya-profile.png`
-- **Resume:** `public/Lavanya_B_Resume.pdf`
-- **Certifications:** Update the certifications array in `src/data.js`.
-- **Projects:** Update the projects array.
-- **Internships:** Update the experience array.
-- **Verification Links:** Add only genuine credential URLs.
-
-## Deployment
-
-This project can be deployed using Vercel.
-
-1. Connect the GitHub repository.
-2. Import the project into Vercel.
-3. Build Command: `npm run build`
-4. Output Directory: `dist`
-5. Deploy the project.
-
-## GitHub
-
-GitHub: https://github.com/lavanyajothi2007-tech
+- Framework: React + Vite
+- Styling: Tailwind CSS
+- Hosting: Vercel
+- Version Control: GitHub
 
 ---
 
-**Lavanya B | AI & Data Science | Portfolio**
+## 📬 Contact
+
+I am continuously learning, exploring new technologies and building projects in Artificial Intelligence and Data Analytics.
+
+**Lavanya B**  
+B.Tech Artificial Intelligence and Data Science  
+Perumal Manimekalai College of Engineering  
+Graduation Year: 2028
+
+---
+
+*Building skills. Creating solutions. Growing through technology.*
