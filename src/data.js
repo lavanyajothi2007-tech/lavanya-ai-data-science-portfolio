@@ -9,7 +9,6 @@ export const profile = {
   intro: 'B.Tech AI & Data Science student with six hands-on internships and training experiences across data analysis, Python development, and database management.',
   location: 'Tirupattur, Tamil Nadu, India',
   email: 'lavanyajothi2007@gmail.com',
-  // Verify this URL opens your profile (resume shows linkedin.com/in/lavanya-b28251319 without the second hyphen)
   linkedin: 'https://linkedin.com/in/lavanya-b-b28251319',
   github: 'https://github.com/lavanyajothi2007-tech',
   photo: `${base}images/lavanya-profile.png`,
@@ -21,6 +20,7 @@ export const about = [
   'I’m pursuing a B.Tech in Artificial Intelligence and Data Science at Er. Perumal Manimekalai College of Engineering, building a foundation in Python, SQL, data analytics, and machine learning fundamentals.',
   'I enjoy translating raw data into insights and building functional applications. I’m looking for Software Engineering, Data Analyst, or AI/ML internship and entry-level opportunities where I can apply what I’ve learned and keep growing.',
 ]
+
 export const interests = [
   'Python programming',
   'SQL and database management',
@@ -41,15 +41,28 @@ export const skills = {
 export const projects = [
   {
     featured: true,
+    name: 'FraudLens',
+    category: 'Financial Technology / Machine Learning',
+    description: 'An intelligent financial fraud detection and model monitoring system combining machine learning, explainable AI, and interactive analytics to identify potentially fraudulent credit card transactions.',
+    problem: 'Fraudulent transactions are extremely rare compared with genuine transactions. Accuracy alone is insufficient to evaluate fraud detection models on highly imbalanced datasets.',
+    solution: 'Developed an end-to-end fraud detection system comparing Logistic Regression, Random Forest, and XGBoost. Integrated SHAP explainability, PSI and KS drift analysis, model performance monitoring, a FastAPI prediction backend, and an interactive Streamlit dashboard. XGBoost achieved 0.9752 ROC-AUC and 0.8140 PR-AUC on the held-out test set.',
+    users: 'ML practitioners, financial analytics learners, and researchers.',
+    tech: ['Python', 'Pandas', 'Scikit-learn', 'XGBoost', 'SHAP', 'FastAPI', 'Streamlit'],
+    live: '',
+    repo: 'https://github.com/lavanyajothi2007-tech/FraudLens',
+    visual: 'FRAUDLENS · INTELLIGENT FRAUD DETECTION',
+  },
+  {
+    featured: false,
     name: 'Resume Skill Gap Analyzer',
     category: 'Career Technology / Data Analytics',
     description: 'A web application that helps users explore their skills and identify potential skill gaps relevant to career opportunities.',
     problem: 'Students often find it hard to see which skills stand between them and the roles they want.',
-    solution: 'A deployed web app for skill analysis and career readiness. Detailed features and tech stack: add once confirmed from the source code.',
+    solution: 'A deployed web app for skill analysis and career readiness.',
     users: 'Students and early-career job seekers.',
-    tech: ['Streamlit (hosting)'],
+    tech: ['Streamlit'],
     live: 'https://lavanya-resume-skill-analyzer.streamlit.app/',
-    repo: '', // add the verified repository URL here
+    repo: '',
     visual: 'SKILL GAP ANALYSIS',
   },
   {
@@ -60,7 +73,7 @@ export const projects = [
     solution: 'Core routing algorithms built on graph-based data structures and optimization techniques, with dynamic input handling, route comparison, and result visualization.',
     tech: ['Python', 'AI/Route Optimization Concepts', 'Data Structures'],
     live: '',
-    repo: '', // add the verified repository URL here
+    repo: '',
     visual: 'ROUTE GRAPH',
   },
   {
