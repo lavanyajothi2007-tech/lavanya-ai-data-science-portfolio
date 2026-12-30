@@ -48,7 +48,7 @@ export const projects = [
     solution: 'Developed an end-to-end fraud detection system comparing Logistic Regression, Random Forest, and XGBoost. Integrated SHAP explainability, PSI and KS drift analysis, model performance monitoring, a FastAPI prediction backend, and an interactive Streamlit dashboard. XGBoost achieved 0.9752 ROC-AUC and 0.8140 PR-AUC on the held-out test set.',
     users: 'ML practitioners, financial analytics learners, and researchers.',
     tech: ['Python', 'Pandas', 'Scikit-learn', 'XGBoost', 'SHAP', 'FastAPI', 'Streamlit'],
-    live: '',
+    live: 'https://fraudlens-kc49nbmjhomnhr27uffv9h.streamlit.app/',
     repo: 'https://github.com/lavanyajothi2007-tech/FraudLens',
     visual: 'FRAUDLENS · INTELLIGENT FRAUD DETECTION',
   },
